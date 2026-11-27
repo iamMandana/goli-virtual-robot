@@ -22,10 +22,11 @@ Built as an internship project. Author: **Mandana Bakhshi** – bakhshi.m2004@gm
 
 ## Run the packaged app (no Python needed)
 
-1. Unzip the **whole** `Goli` folder from `Goli.zip`. Do not run the exe from inside the zip.
-2. Double-click `Goli.exe`.
-3. On the start screen, click **API key**, paste your own Groq key and click **Save & test**.
-4. Choose a personality and scenario, then start talking.
+1. Download the Windows app: https://github.com/iamMandana/goli-virtual-robot/releases/tag/v1.0 
+2. Unzip the **whole** `Goli` folder from `Goli.zip`. Do not run the exe from inside the zip.
+3. Double-click `Goli.exe`.
+4. On the start screen, click **API key**, paste your own Groq key and click **Save & test**.
+5. Choose a personality and scenario, then start talking.
 
 Each person uses their own key. The key is stored on that Windows account only (Windows Credential Manager, or `%APPDATA%\Goli\settings.json` as a fallback).
 
@@ -66,7 +67,6 @@ The result is in `dist\Goli\`. Set `CONSOLE = False` in `goli.spec` for a releas
 
 ## Project layout
 
-- `gui/` – application code and assets
 - `goli.spec` – PyInstaller build settings
 - `installer.iss` – Inno Setup installer script
 - `requirements.txt` – Python packages
