@@ -1,0 +1,14 @@
+@"
+.venv/
+.venv2/
+venv/
+__pycache__/
+*.pyc
+build/
+dist/
+Goli.zip
+*.log
+.env
+settings.json
+launch.json
+"@ | Set-Content -Encoding ascii .gitignore

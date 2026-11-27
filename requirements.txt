@@ -1,0 +1,17 @@
+# Use Python 3.11 or 3.12 (PyAudio wheels are the usual sticking point on newer versions)
+PyQt6>=6.6
+opencv-python>=4.9
+numpy
+openai>=1.30
+SpeechRecognition>=3.10
+PyAudio>=0.2.14
+pywin32>=306
+requests
+beautifulsoup4
+keyring
+
+# Optional: better face detection (also set USE_MEDIAPIPE = True in goli.spec)
+# mediapipe
+
+# Build tools
+pyinstaller>=6.0
